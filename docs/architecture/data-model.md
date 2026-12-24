@@ -251,7 +251,7 @@ StepExecution {
   inputs: JSON
   ai_prompt: string (resolved, final)
   ai_response: string (raw)
-  ai_model: string (e.g., 'claude-opus-4-7')
+  ai_model: string (e.g., 'claude-sonnet-5-6')
   ai_latency_ms: integer
   ai_cost_usd: decimal
   ai_tokens_in: integer
